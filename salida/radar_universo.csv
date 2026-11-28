@@ -1,161 +1,161 @@
 fecha_datos,ticker,nombre,tema,referencia,divisa,precio,ret_5d,rel_5d,rel_1m,rel_3m,rel_6m,mom_12_1,vol_semana_x,vol_pico_x,dist_max52,compras_directivos_usd,senales,direccion,puntuacion,repetida,detalle,estado
-2026-11-20,ETN,Eaton,Energía y red,GRID,USD,311.33,-11.1,-2.6,-4.6,-5.7,4.2,11.0,1.31,2.08,-32.1,170894,Compras de directivos; Mínimo de 52 semanas,Mixta,5.0,no,"2 directivos compraron 170.894 $ en mercado (See Remarks below., consejero); nuevo mínimo de 52 semanas",ok
-2026-11-20,TSM,TSMC,Chips e IA,SOXX,USD,318.71,-19.5,-2.7,-0.5,5.0,10.8,52.1,1.83,3.48,-34.4,802889,Compras de directivos,Alcista,4.0,no,"2 directivos compraron 802.889 $ en mercado (VP, consejero)",ok
-2026-11-20,KTOS,Kratos,Defensa,ITA,USD,26.89,-20.1,-13.3,-27.5,-36.7,-42.8,-44.2,1.17,1.6,-79.4,201091,Compras de directivos; Mínimo de 52 semanas,Mixta,4.0,no,King David Arnold (consejero) compró 201.091 $ en mercado; nuevo mínimo de 52 semanas,ok
-2026-11-20,GRE.MC,Grenergy,Energía y red,EXH9.DE,EUR,50.9,-24.9,-20.0,-20.5,-49.1,-64.4,-8.5,2.42,8.2,-62.3,0,Volumen anómalo; Mínimo de 52 semanas; Hundimiento de fuerza relativa,Bajista,4.0,no,"volumen de la semana 2,4× su media, pico diario 8,2×, con -20,0 pp frente a EXH9.DE (3,2 σ); nuevo mínimo de 52 semanas; fuerza relativa en mínimos de 6 meses: -49,1 pp a 3 meses frente a EXH9.DE (2,2 σ)",ok
-2026-11-20,AVIO.MI,Avio,Espacio,UFO,EUR,39.0,18.3,29.5,36.5,41.6,32.8,15.4,3.93,12.17,-11.1,0,Volumen anómalo; Ruptura de fuerza relativa,Alcista,4.0,no,"volumen de la semana 3,9× su media, pico diario 12,2×, con +29,5 pp frente a UFO (3,9 σ); fuerza relativa en máximos de 6 meses: +41,6 pp a 3 meses frente a UFO (1,6 σ)",ok
-2026-11-20,USAR,USA Rare Earth,Materias primas críticas,REMX,USD,6.27,-22.6,-7.3,-16.8,-19.7,-19.8,-30.6,1.61,2.36,-79.6,2996645,Compras de directivos; Mínimo de 52 semanas,Mixta,4.0,no,Blitzer Michael (consejero) compró 2.996.645 $ en mercado; nuevo mínimo de 52 semanas,ok
-2026-11-20,MP,MP Materials,Materias primas críticas,REMX,USD,33.95,-11.8,3.5,6.7,6.8,9.8,-37.5,1.19,1.69,-53.3,220202,Compras de directivos,Alcista,3.0,no,Corbett Ryan (CFO) compró 220.202 $ en mercado,ok
-2026-11-20,R3NK.DE,Renk,Defensa,pares de Defensa,EUR,30.53,-6.8,-2.3,-11.7,-24.1,-35.5,-26.3,0.65,0.9,-53.4,0,Hundimiento de fuerza relativa; Mínimo de 52 semanas,Bajista,1.5,no,"fuerza relativa en mínimos de 6 meses: -24,1 pp a 3 meses frente a pares de Defensa (1,6 σ); nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
-2026-11-20,RHM.DE,Rheinmetall,Defensa,pares de Defensa,EUR,693.4,-9.4,-5.1,-26.8,-27.7,-37.3,-32.5,1.2,2.04,-63.5,0,Hundimiento de fuerza relativa; Mínimo de 52 semanas,Bajista,1.33,no,"fuerza relativa en mínimos de 6 meses: -27,7 pp a 3 meses frente a pares de Defensa (1,6 σ); nuevo mínimo de 52 semanas, 3.ª semana seguida",ok
-2026-11-20,CLS,Celestica,Chips e IA,QQQ,USD,201.8,-15.4,-5.6,-11.6,-18.9,-31.8,-11.3,1.13,2.2,-57.3,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,CRWV,CoreWeave,Chips e IA,QQQ,USD,39.51,-25.1,-15.2,-15.7,-43.0,-50.3,-23.5,1.26,1.75,-71.4,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,GOOGL,Alphabet,Chips e IA,QQQ,USD,265.29,-9.6,0.2,-4.7,-10.6,-16.5,14.4,1.27,2.13,-34.0,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,ORCL,Oracle,Chips e IA,QQQ,USD,101.19,-18.7,-8.8,-5.9,-15.9,-33.8,-41.9,0.74,1.51,-58.9,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,AVAV,AeroVironment,Defensa,ITA,USD,86.79,-25.6,-18.8,-23.9,-28.3,-40.7,-56.7,0.81,1.39,-77.9,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,BWXT,BWX Technologies,Defensa,ITA,USD,108.54,-10.9,-4.1,-11.9,-13.2,-36.6,-26.7,1.4,2.5,-54.2,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,DRS,Leonardo DRS,Defensa,ITA,USD,31.27,-10.5,-3.7,-5.8,-5.1,-19.4,6.4,0.85,1.44,-36.8,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,KRMN,Karman,Defensa,ITA,USD,29.25,-27.5,-20.7,-12.8,-30.0,-45.1,-41.5,0.82,1.2,-74.6,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,ANE.MC,Acciona Energía,Energía y red,EXH9.DE,EUR,18.69,-7.7,-2.9,-14.3,-15.9,-23.9,5.5,1.59,3.26,-23.3,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,SMR,NuScale Power,Energía y red,NLR,USD,3.36,-27.4,-14.5,-22.2,-29.0,-30.7,-73.8,0.99,1.22,-85.3,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,PL,Planet Labs,Espacio,UFO,USD,10.53,-23.2,-12.0,-10.7,-33.5,-36.3,14.4,0.73,1.06,-79.5,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,CCJ,Cameco,Materias primas críticas,URA,USD,58.0,-17.4,-2.2,-5.2,-2.0,0.7,-5.5,1.2,1.73,-56.7,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,SQM,SQM,Materias primas críticas,LIT,USD,46.97,-11.7,-0.9,-2.4,-9.9,-1.6,-5.1,1.12,1.55,-49.4,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,UEC,Uranium Energy,Materias primas críticas,URA,USD,5.3,-19.8,-4.6,-7.9,-17.3,-14.8,-35.6,1.1,1.53,-73.7,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,ASTS,AST SpaceMobile,Telecom y satélites,UFO,USD,23.27,-28.1,-16.9,-31.7,-45.8,-38.2,-31.1,1.39,1.89,-82.5,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
-2026-11-20,NVDA,NVIDIA,Chips e IA,SOXX,USD,125.53,-22.4,-5.6,-19.1,-13.7,-11.2,17.6,2.75,6.04,-47.5,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
-2026-11-20,GSAT,Globalstar,Telecom y satélites,UFO,USD,85.65,-0.0,11.2,13.3,25.6,47.8,42.8,1.46,2.44,-1.3,0,Máximo de 52 semanas,Alcista,0.33,sí,"nuevo máximo de 52 semanas, 3.ª semana seguida",ok
-2026-11-20,000660.KS,SK Hynix,Chips e IA,SOXX,KRW,1113000.0,-7.8,8.9,13.1,7.7,-7.1,128.7,0.99,1.27,-61.9,0,,,0.0,,,ok
-2026-11-20,005930.KS,Samsung Electronics,Chips e IA,SOXX,KRW,183100.0,-10.5,6.3,7.3,8.9,-0.2,147.1,0.91,1.05,-48.6,0,,,0.0,,,ok
-2026-11-20,6857.T,Advantest,Chips e IA,SOXX,JPY,24255.0,-20.1,-3.3,-2.8,-2.2,22.3,62.9,1.85,2.2,-42.0,0,,,0.0,,,ok
-2026-11-20,8035.T,Tokyo Electron,Chips e IA,SOXX,JPY,8309.0,-11.4,5.3,8.7,4.7,14.6,54.9,1.34,1.61,-46.9,0,,,0.0,,,ok
-2026-11-20,AIXA.DE,Aixtron,Chips e IA,SOXX,EUR,29.42,-8.5,8.3,22.0,2.4,-19.2,77.8,0.9,1.56,-51.3,0,,,0.0,,,ok
-2026-11-20,ALAB,Astera Labs,Chips e IA,SOXX,USD,180.35,-18.1,-1.4,-8.1,-8.7,-10.8,87.1,1.2,1.94,-62.7,0,,,0.0,,,ok
-2026-11-20,AMAT,Applied Materials,Chips e IA,SOXX,USD,302.63,-17.6,-0.9,2.9,-11.3,1.3,65.6,1.1,2.17,-58.0,0,,,0.0,,,ok
-2026-11-20,AMD,AMD,Chips e IA,SOXX,USD,424.39,-20.0,-3.2,5.9,21.0,23.1,134.2,1.85,3.22,-34.7,0,,,0.0,,,ok
-2026-11-20,AMZN,Amazon,Chips e IA,QQQ,USD,246.82,-6.8,3.1,12.5,8.5,8.2,15.9,1.25,2.13,-13.1,0,,,0.0,,,ok
-2026-11-20,ANET,Arista Networks,Chips e IA,QQQ,USD,167.62,-14.4,-4.6,11.9,3.0,25.3,41.3,1.28,2.67,-22.7,0,,,0.0,,,ok
-2026-11-20,APH,Amphenol,Chips e IA,QQQ,USD,69.72,-10.2,-0.4,9.3,3.8,22.2,11.0,0.97,1.61,-21.3,0,,,0.0,,,ok
-2026-11-20,ARM,Arm Holdings,Chips e IA,SOXX,USD,152.2,-19.5,-2.8,-5.5,-10.1,-20.5,58.1,1.07,2.06,-65.4,0,,,0.0,,,ok
-2026-11-20,ASM.AS,ASM International,Chips e IA,SOXX,EUR,639.6,-7.9,8.8,10.5,0.6,2.6,51.7,1.19,1.84,-40.7,0,,,0.0,,,ok
-2026-11-20,ASML.AS,ASML,Chips e IA,SOXX,EUR,1168.0,-12.8,4.0,2.7,1.3,15.3,65.8,1.39,2.47,-32.0,0,,,0.0,,,ok
-2026-11-20,AVGO,Broadcom,Chips e IA,SOXX,USD,304.41,-11.6,5.1,16.7,12.6,5.1,-5.3,1.3,2.49,-36.6,0,,,0.0,,,ok
-2026-11-20,BESI.AS,BE Semiconductor,Chips e IA,SOXX,EUR,142.7,-7.4,9.3,11.0,-5.0,-19.3,27.0,0.84,1.29,-55.4,0,,,0.0,,,ok
-2026-11-20,CIEN,Ciena,Chips e IA,QQQ,USD,234.37,-15.8,-6.0,-14.1,-24.7,-47.5,76.2,0.93,1.38,-62.6,0,,,0.0,,,ok
-2026-11-20,COHR,Coherent,Chips e IA,SOXX,USD,187.22,-13.5,3.2,12.6,-5.6,-20.5,49.9,1.26,1.9,-56.1,0,,,0.0,,,ok
-2026-11-20,CRDO,Credo Technology,Chips e IA,SOXX,USD,99.86,-23.5,-6.8,-16.9,-30.2,-24.6,18.3,0.86,1.58,-67.0,0,,,0.0,,,ok
-2026-11-20,DELL,Dell Technologies,Chips e IA,QQQ,USD,278.02,-18.7,-8.9,-25.6,-23.4,10.1,295.2,1.08,1.85,-52.7,0,,,0.0,,,ok
-2026-11-20,IFX.DE,Infineon,Chips e IA,SOXX,EUR,45.44,-8.9,7.8,11.4,6.2,-12.2,58.6,1.18,2.01,-48.4,0,,,0.0,,,ok
-2026-11-20,INTC,Intel,Chips e IA,SOXX,USD,51.28,-13.4,3.3,-18.3,-15.4,-27.7,151.0,1.03,2.04,-63.6,0,,,0.0,,,ok
-2026-11-20,KLAC,KLA,Chips e IA,SOXX,USD,126.87,-16.0,0.8,8.3,-3.4,-1.7,31.0,1.19,2.17,-57.8,0,,,0.0,,,ok
-2026-11-20,LITE,Lumentum,Chips e IA,SOXX,USD,460.54,-22.2,-5.5,-17.0,-18.9,-21.5,188.5,0.82,1.19,-59.4,0,,,0.0,,,ok
-2026-11-20,LRCX,Lam Research,Chips e IA,SOXX,USD,183.27,-18.3,-1.5,1.9,-14.9,-9.4,60.2,1.23,2.42,-57.7,0,,,0.0,,,ok
-2026-11-20,MELE.BR,Melexis,Chips e IA,SOXX,EUR,52.5,-8.1,8.7,13.2,5.7,-4.6,19.2,1.12,2.38,-37.5,0,,,0.0,,,ok
-2026-11-20,META,Meta Platforms,Chips e IA,QQQ,USD,560.84,-12.0,-2.1,0.1,15.1,7.5,13.7,0.68,1.33,-27.9,0,,,0.0,,,ok
-2026-11-20,MPWR,Monolithic Power Systems,Chips e IA,SOXX,USD,1142.05,-17.3,-0.5,20.4,16.8,3.3,37.0,1.14,2.3,-32.2,0,,,0.0,,,ok
-2026-11-20,MRVL,Marvell,Chips e IA,SOXX,USD,122.28,-21.4,-4.7,-23.7,-21.1,-7.1,183.8,1.17,1.96,-61.3,0,,,0.0,,,ok
-2026-11-20,MSFT,Microsoft,Chips e IA,QQQ,USD,484.52,-6.7,3.2,7.0,14.3,33.1,11.2,1.34,2.28,-12.7,0,,,0.0,,,ok
-2026-11-20,MU,Micron,Chips e IA,SOXX,USD,594.51,-23.1,-6.3,-8.6,-8.4,10.8,291.2,1.29,2.17,-51.0,0,,,0.0,,,ok
-2026-11-20,NBIS,Nebius,Chips e IA,QQQ,USD,81.31,-29.3,-19.5,-36.1,-50.8,-49.9,72.6,1.6,2.56,-71.6,0,,,0.0,,,ok
-2026-11-20,NOD.OL,Nordic Semiconductor,Chips e IA,SOXX,NOK,167.5,-8.2,8.6,17.9,26.1,13.7,46.3,1.17,2.25,-19.3,0,,,0.0,,,ok
-2026-11-20,ONTO,Onto Innovation,Chips e IA,SOXX,USD,170.16,-15.8,0.9,8.0,-13.9,-4.3,56.4,1.16,1.59,-55.0,0,,,0.0,,,ok
-2026-11-20,PLTR,Palantir,Chips e IA,QQQ,USD,143.49,-14.0,-4.1,-13.6,-5.0,21.0,22.3,0.9,1.69,-31.4,0,,,0.0,,,ok
-2026-11-20,QCOM,Qualcomm,Chips e IA,SOXX,USD,149.94,-12.4,4.3,9.1,23.3,-5.8,9.5,1.0,1.96,-39.7,0,,,0.0,,,ok
-2026-11-20,SMCI,Super Micro Computer,Chips e IA,QQQ,USD,21.65,-18.8,-9.0,-22.7,-26.3,-25.6,3.1,0.96,1.3,-56.8,0,,,0.0,,,ok
-2026-11-20,SMHN.DE,SUSS MicroTec,Chips e IA,SOXX,EUR,43.86,-9.2,7.5,6.0,-14.0,-21.7,61.4,0.8,1.49,-60.7,0,,,0.0,,,ok
-2026-11-20,SNPS,Synopsys,Chips e IA,SOXX,USD,396.17,-12.3,4.4,16.3,29.0,6.9,12.7,0.74,1.21,-25.9,0,,,0.0,,,ok
-2026-11-20,SOI.PA,Soitec,Chips e IA,SOXX,EUR,96.3,-6.3,10.4,4.3,11.7,-18.8,373.0,1.41,2.65,-49.9,0,,,0.0,,,ok
-2026-11-20,STMPA.PA,STMicroelectronics,Chips e IA,SOXX,EUR,36.72,-12.5,4.3,12.2,9.8,-7.3,108.8,1.31,2.17,-47.0,0,,,0.0,,,ok
-2026-11-20,TER,Teradyne,Chips e IA,SOXX,USD,204.78,-17.3,-0.6,-11.8,-18.1,-12.5,89.6,0.99,2.09,-57.7,0,,,0.0,,,ok
-2026-11-20,XFAB.PA,X-FAB,Chips e IA,SOXX,EUR,4.42,-14.5,2.2,6.3,-3.6,-30.0,9.9,0.97,2.23,-63.8,0,,,0.0,,,ok
-2026-11-20,AIR.PA,Airbus,Defensa,pares de Defensa,EUR,189.96,-8.1,-3.7,4.4,5.3,19.3,-1.7,1.01,1.41,-12.1,0,,,0.0,,,ok
-2026-11-20,AM.PA,Dassault Aviation,Defensa,pares de Defensa,EUR,295.2,-2.6,2.2,5.1,13.6,9.2,16.0,0.76,1.19,-15.0,0,,,0.0,,,ok
-2026-11-20,BA.L,BAE Systems,Defensa,pares de Defensa,GBp,1814.0,-4.1,0.5,0.7,0.4,2.5,18.5,1.17,2.0,-22.2,0,,,0.0,,,ok
-2026-11-20,BAB.L,Babcock International,Defensa,pares de Defensa,GBp,1011.5,1.9,6.9,14.6,8.1,5.6,-13.6,1.38,2.42,-32.7,0,,,0.0,,,ok
-2026-11-20,CHG.L,Chemring,Defensa,pares de Defensa,GBp,519.5,2.1,7.1,4.3,7.6,9.7,14.3,1.17,1.99,-18.6,0,,,0.0,,,ok
-2026-11-20,CW,Curtiss-Wright,Defensa,ITA,USD,440.81,-5.9,0.9,-4.2,-14.3,-29.6,-10.6,0.69,1.04,-44.4,0,,,0.0,,,ok
-2026-11-20,ESLT,Elbit Systems,Defensa,ITA,USD,655.89,-6.5,0.3,-9.0,5.1,-2.7,60.0,0.99,1.41,-35.1,0,,,0.0,,,ok
-2026-11-20,EXA.PA,Exail Technologies,Defensa,pares de Defensa,EUR,125.8,0.2,5.1,7.6,14.1,-3.1,71.0,0.39,0.68,-15.5,0,,,0.0,,,ok
-2026-11-20,FCT.MI,Fincantieri,Defensa,pares de Defensa,EUR,10.78,-5.5,-0.9,-4.3,-2.6,0.9,-32.7,1.07,1.59,-46.7,0,,,0.0,,,ok
-2026-11-20,GD,General Dynamics,Defensa,ITA,USD,341.5,-5.4,1.4,0.3,4.5,13.0,7.3,0.83,1.01,-13.3,0,,,0.0,,,ok
-2026-11-20,HAG.DE,Hensoldt,Defensa,pares de Defensa,EUR,75.12,-6.6,-2.1,-4.0,-1.7,-5.5,16.4,0.93,1.29,-21.8,0,,,0.0,,,ok
-2026-11-20,HEI,HEICO,Defensa,ITA,USD,322.8,-4.4,2.4,10.8,6.8,20.2,0.7,0.8,0.87,-13.8,0,,,0.0,,,ok
-2026-11-20,HII,Huntington Ingalls,Defensa,ITA,USD,280.34,-7.8,-1.0,3.5,11.1,-0.0,-5.7,0.72,0.9,-37.7,0,,,0.0,,,ok
-2026-11-20,HO.PA,Thales,Defensa,pares de Defensa,EUR,223.4,-1.6,3.2,5.5,1.6,4.8,2.0,0.95,1.3,-17.8,0,,,0.0,,,ok
-2026-11-20,IDR.MC,Indra,Defensa,pares de Defensa,EUR,49.67,-15.5,-11.6,-14.3,-6.6,1.0,41.1,1.38,1.99,-24.1,0,,,0.0,,,ok
-2026-11-20,KOG.OL,Kongsberg Gruppen,Defensa,pares de Defensa,NOK,326.7,-5.1,-0.5,13.8,18.2,10.6,40.2,0.68,1.24,-21.8,0,,,0.0,,,ok
-2026-11-20,LDO.MI,Leonardo,Defensa,pares de Defensa,EUR,47.83,-4.5,0.1,5.9,0.1,0.3,6.2,0.98,1.27,-24.7,0,,,0.0,,,ok
-2026-11-20,LDOS,Leidos,Defensa,ITA,USD,122.21,-5.7,1.1,-6.5,3.6,10.0,-25.7,0.87,1.41,-37.8,0,,,0.0,,,ok
-2026-11-20,LHX,L3Harris,Defensa,ITA,USD,249.89,-7.6,-0.8,1.2,11.1,-7.9,-7.0,1.03,1.44,-33.2,0,,,0.0,,,ok
-2026-11-20,LMT,Lockheed Martin,Defensa,ITA,USD,565.5,-4.4,2.4,-1.2,16.7,20.3,32.8,0.81,1.21,-15.4,0,,,0.0,,,ok
-2026-11-20,MRCY,Mercury Systems,Defensa,ITA,USD,72.16,-10.7,-3.9,-1.6,-4.9,-15.9,15.3,0.73,0.94,-42.8,0,,,0.0,,,ok
-2026-11-20,NOC,Northrop Grumman,Defensa,ITA,USD,534.31,-2.2,4.6,-0.4,13.4,9.3,2.4,0.91,1.12,-29.8,0,,,0.0,,,ok
-2026-11-20,QQ.L,QinetiQ,Defensa,pares de Defensa,GBp,460.4,-5.3,-0.8,1.5,0.8,6.4,20.1,0.88,1.51,-19.4,0,,,0.0,,,ok
-2026-11-20,RTX,RTX,Defensa,ITA,USD,190.17,-3.2,3.6,1.0,6.5,21.1,17.2,1.02,1.41,-15.3,0,,,0.0,,,ok
-2026-11-20,SAAB-B.ST,Saab,Defensa,pares de Defensa,SEK,591.5,-5.8,-1.3,-0.9,4.4,14.8,22.3,0.92,1.13,-18.6,0,,,0.0,,,ok
-2026-11-20,THEON.AS,Theon International,Defensa,pares de Defensa,EUR,26.56,-1.1,3.7,1.9,-9.4,-6.9,13.8,1.53,2.61,-30.7,0,,,0.0,,,ok
-2026-11-20,ABBN.SW,ABB,Energía y red,GRID,CHF,65.34,-6.8,1.8,3.5,-3.4,-2.5,28.8,1.02,1.8,-26.2,0,,,0.0,,,ok
-2026-11-20,BE,Bloom Energy,Energía y red,GRID,USD,142.39,-25.3,-16.7,-24.3,-12.8,-30.7,106.1,0.99,1.97,-58.8,0,,,0.0,,,ok
-2026-11-20,CEG,Constellation Energy,Energía y red,XLU,USD,237.41,-14.5,-12.2,-6.6,-13.4,-15.3,-26.1,0.96,1.7,-36.9,0,,,0.0,,,ok
-2026-11-20,ELE.MC,Endesa,Energía y red,EXH9.DE,EUR,43.12,-6.2,-1.3,-1.0,-0.8,19.9,46.5,1.13,1.45,-6.2,0,,,0.0,,,ok
-2026-11-20,ELI.BR,Elia,Energía y red,EXH9.DE,EUR,126.3,-7.2,-2.3,-0.7,-3.9,-10.4,23.6,1.01,1.36,-9.8,0,,,0.0,,,ok
-2026-11-20,ENEL.MI,Enel,Energía y red,EXH9.DE,EUR,9.416,-5.4,-0.5,0.7,-4.8,-3.8,10.1,0.95,1.36,-6.3,0,,,0.0,,,ok
-2026-11-20,ENR.DE,Siemens Energy,Energía y red,GRID,EUR,118.32,-9.9,-1.3,5.5,-8.9,-9.0,21.7,1.07,1.9,-36.9,0,,,0.0,,,ok
-2026-11-20,EOAN.DE,E.ON,Energía y red,EXH9.DE,EUR,18.61,-4.4,0.5,-0.3,2.2,-1.1,22.1,0.72,1.18,-5.5,0,,,0.0,,,ok
-2026-11-20,GEV,GE Vernova,Energía y red,GRID,USD,699.33,-12.3,-3.7,-4.7,-8.0,-9.1,43.5,1.39,2.31,-40.4,0,,,0.0,,,ok
-2026-11-20,HUBB,Hubbell,Energía y red,GRID,USD,403.66,-6.9,1.7,1.5,5.3,10.1,11.0,0.77,1.31,-27.2,0,,,0.0,,,ok
-2026-11-20,IBE.MC,Iberdrola,Energía y red,EXH9.DE,EUR,22.67,-4.3,0.6,2.6,9.3,13.8,24.7,0.89,1.49,-4.3,0,,,0.0,,,ok
-2026-11-20,LR.PA,Legrand,Energía y red,GRID,EUR,127.4,-6.6,2.0,11.8,6.9,7.1,-2.2,0.81,1.27,-19.1,0,,,0.0,,,ok
-2026-11-20,NEE,NextEra Energy,Energía y red,XLU,USD,83.45,-1.2,1.1,2.4,0.5,0.2,3.1,0.91,1.22,-13.5,0,,,0.0,,,ok
-2026-11-20,NEX.PA,Nexans,Energía y red,GRID,EUR,120.0,-7.2,1.4,13.2,-1.2,-6.1,-3.9,1.07,1.44,-27.2,0,,,0.0,,,ok
-2026-11-20,NG.L,National Grid,Energía y red,EXH9.DE,GBp,1227.5,-4.3,0.6,-1.3,2.8,-4.1,13.0,0.69,1.34,-12.3,0,,,0.0,,,ok
-2026-11-20,NKT.CO,NKT,Energía y red,GRID,DKK,774.5,-9.9,-1.3,5.4,-3.1,-7.9,11.8,1.53,3.08,-30.4,0,,,0.0,,,ok
-2026-11-20,NRG,NRG Energy,Energía y red,XLU,USD,87.8,-8.9,-6.6,-6.2,-21.9,-32.9,-41.8,0.84,1.6,-51.7,0,,,0.0,,,ok
-2026-11-20,NTGY.MC,Naturgy,Energía y red,EXH9.DE,EUR,30.02,-3.2,1.7,-2.0,-1.1,4.6,21.5,0.77,1.2,-3.2,0,,,0.0,,,ok
-2026-11-20,OKLO,Oklo,Energía y red,NLR,USD,19.85,-16.4,-3.5,-10.9,-15.3,-30.0,-72.9,0.77,1.57,-82.2,0,,,0.0,,,ok
-2026-11-20,PRY.MI,Prysmian,Energía y red,GRID,EUR,100.5,-6.6,2.0,9.1,-3.3,-13.1,24.8,0.93,1.9,-35.9,0,,,0.0,,,ok
-2026-11-20,PWR,Quanta Services,Energía y red,GRID,USD,559.03,-6.5,2.1,12.4,9.5,1.4,27.9,1.11,2.23,-28.8,0,,,0.0,,,ok
-2026-11-20,RED.MC,Redeia,Energía y red,EXH9.DE,EUR,16.2,-0.6,4.3,7.5,2.7,8.8,2.8,0.95,1.33,-0.6,0,,,0.0,,,ok
-2026-11-20,RWE.DE,RWE,Energía y red,EXH9.DE,EUR,55.7,-6.5,-1.6,-3.7,-7.6,-2.3,31.6,0.75,1.35,-8.4,0,,,0.0,,,ok
-2026-11-20,SLR.MC,Solaria,Energía y red,EXH9.DE,EUR,13.77,-12.5,-7.6,-3.7,-22.8,-45.9,-15.2,1.54,3.61,-46.5,0,,,0.0,,,ok
-2026-11-20,SU.PA,Schneider Electric,Energía y red,GRID,EUR,226.55,-6.9,1.7,4.8,-9.9,4.8,7.0,0.86,1.5,-27.2,0,,,0.0,,,ok
-2026-11-20,TLN,Talen Energy,Energía y red,XLU,USD,332.92,-10.8,-8.5,0.9,10.1,-6.4,-12.5,0.97,1.89,-24.0,0,,,0.0,,,ok
-2026-11-20,TRN.MI,Terna,Energía y red,EXH9.DE,EUR,9.46,-5.7,-0.8,-1.9,-7.7,-5.8,7.6,1.0,1.4,-8.8,0,,,0.0,,,ok
-2026-11-20,VRT,Vertiv,Energía y red,GRID,USD,166.24,-17.1,-8.5,-4.2,-17.6,-26.7,18.3,1.1,2.13,-55.8,0,,,0.0,,,ok
-2026-11-20,VST,Vistra,Energía y red,XLU,USD,115.25,-12.7,-10.4,-18.2,-15.3,-22.7,-18.5,0.78,1.62,-35.8,0,,,0.0,,,ok
-2026-11-20,BKSY,BlackSky,Espacio,UFO,USD,16.37,-30.7,-19.5,7.3,-17.4,-25.2,18.7,1.04,1.56,-68.3,0,,,0.0,,,ok
-2026-11-20,FLY,Firefly Aerospace,Espacio,UFO,USD,17.69,-29.3,-18.1,10.2,-4.0,-23.6,-7.0,0.96,1.66,-69.9,0,,,0.0,,,ok
-2026-11-20,GOMX.ST,GomSpace,Espacio,UFO,SEK,13.04,-8.1,3.1,20.5,30.2,1.2,-24.3,1.38,2.65,-48.3,0,,,0.0,,,ok
-2026-11-20,LUNR,Intuitive Machines,Espacio,UFO,USD,8.775,-32.0,-20.8,-7.2,-29.4,-37.2,22.9,1.12,1.51,-80.8,0,,,0.0,,,ok
-2026-11-20,MDA.TO,MDA Space,Espacio,UFO,CAD,36.88,-10.4,0.8,5.3,5.4,1.6,68.8,0.61,0.96,-45.1,0,,,0.0,,,ok
-2026-11-20,OHB.DE,OHB,Espacio,UFO,EUR,172.0,-2.8,8.4,-8.9,3.9,-19.2,110.6,0.83,1.19,-71.9,0,,,0.0,,,ok
-2026-11-20,RDW,Redwire,Espacio,UFO,USD,5.65,-26.4,-15.2,-22.1,-32.6,-27.2,53.1,0.95,1.52,-78.2,99997,,,0.0,,,ok
-2026-11-20,RKLB,Rocket Lab,Espacio,UFO,USD,45.42,-25.6,-14.4,-2.4,-14.7,-26.0,21.0,0.76,1.11,-69.8,0,,,0.0,,,ok
-2026-11-20,SATL,Satellogic,Espacio,UFO,USD,2.465,-24.8,-13.6,-25.7,-35.8,-36.9,192.1,1.28,3.22,-77.0,0,,,0.0,,,ok
-2026-11-20,SPIR,Spire Global,Espacio,UFO,USD,7.36,-19.5,-8.3,-7.1,-29.0,-24.6,12.0,1.31,2.76,-71.1,0,,,0.0,,,ok
-2026-11-20,VOYG,Voyager Technologies,Espacio,UFO,USD,18.74,-30.2,-19.0,-12.6,-29.3,-17.0,36.5,0.71,1.49,-63.8,0,,,0.0,,,ok
-2026-11-20,ALB,Albemarle,Materias primas críticas,LIT,USD,79.7,-14.2,-3.3,0.5,-11.7,-15.3,-23.2,0.95,1.71,-62.8,0,,,0.0,,,ok
-2026-11-20,ANTO.L,Antofagasta,Materias primas críticas,COPX,GBp,2655.0,-15.9,2.2,8.9,4.8,-2.7,23.4,1.62,2.5,-40.4,0,,,0.0,,,ok
-2026-11-20,ATYM.L,Atalaya Mining,Materias primas críticas,COPX,GBp,709.0,-15.2,2.8,7.2,8.2,17.7,31.9,1.25,2.21,-36.1,0,,,0.0,,,ok
-2026-11-20,BOL.ST,Boliden,Materias primas críticas,COPX,SEK,446.5,-11.6,6.5,13.9,14.7,7.5,17.2,2.14,3.09,-36.8,0,,,0.0,,,ok
-2026-11-20,FCX,Freeport-McMoRan,Materias primas críticas,COPX,USD,45.99,-21.8,-3.8,-6.0,-0.4,7.1,62.9,2.08,2.8,-42.3,0,,,0.0,,,ok
-2026-11-20,GLEN.L,Glencore,Materias primas críticas,COPX,GBp,449.5,-12.2,5.8,5.0,13.9,11.1,62.0,0.88,1.46,-28.5,0,,,0.0,,,ok
-2026-11-20,ILU.AX,Iluka Resources,Materias primas críticas,REMX,AUD,5.2,-15.8,-0.5,13.7,15.3,19.1,-12.1,1.18,1.67,-38.9,0,,,0.0,,,ok
-2026-11-20,KAP.L,Kazatomprom,Materias primas críticas,URA,USD,55.3,-7.6,7.6,13.9,19.9,,,0.98,2.15,-27.7,0,,,0.0,,,ok
-2026-11-20,LYC.AX,Lynas Rare Earths,Materias primas críticas,REMX,AUD,12.44,-7.1,8.2,22.5,17.6,17.5,-15.7,1.16,1.43,-43.6,0,,,0.0,,,ok
-2026-11-20,NDA.DE,Aurubis,Materias primas críticas,COPX,EUR,122.0,-12.0,6.0,13.9,7.0,-11.3,25.3,0.96,2.05,-44.3,0,,,0.0,,,ok
-2026-11-20,NXE,NexGen Energy,Materias primas críticas,URA,USD,6.4,-16.9,-1.7,0.4,-0.1,5.6,1.2,1.75,2.82,-54.0,0,,,0.0,,,ok
-2026-11-20,UMI.BR,Umicore,Materias primas críticas,LIT,EUR,15.84,-10.1,0.8,0.8,-4.4,-1.8,26.9,1.54,2.56,-40.2,0,,,0.0,,,ok
-2026-11-20,AMP.MC,Amper,Telecom y satélites,EXV2.DE,EUR,4.23,-10.6,-6.5,-0.9,-2.3,0.1,27.2,1.11,2.55,-22.4,0,,,0.0,,,ok
-2026-11-20,CLNX.MC,Cellnex,Telecom y satélites,EXV2.DE,EUR,24.9,-7.3,-3.3,-2.3,-1.1,3.7,3.9,0.81,1.37,-22.2,0,,,0.0,,,ok
-2026-11-20,ERIC-B.ST,Ericsson,Telecom y satélites,EXV2.DE,SEK,101.7,-5.2,-1.1,1.0,12.0,-1.0,14.9,0.65,1.07,-18.9,0,,,0.0,,,ok
-2026-11-20,ETL.PA,Eutelsat,Telecom y satélites,UFO,EUR,1.4745,-15.5,-4.3,-11.3,-6.5,-23.4,-18.6,0.7,1.61,-67.3,0,,,0.0,,,ok
-2026-11-20,INW.MI,Inwit,Telecom y satélites,EXV2.DE,EUR,7.265,-3.4,0.6,0.2,23.3,23.9,4.3,0.58,0.91,-12.3,0,,,0.0,,,ok
-2026-11-20,IRDM,Iridium,Telecom y satélites,UFO,USD,42.08,-7.6,3.6,5.2,9.5,30.4,184.4,0.76,1.78,-24.2,0,,,0.0,,,ok
-2026-11-20,NOKIA.HE,Nokia,Telecom y satélites,EXV2.DE,EUR,6.444,-11.7,-7.6,-11.2,-20.2,-35.1,33.7,0.95,1.84,-55.7,0,,,0.0,,,ok
-2026-11-20,SATS,EchoStar,Telecom y satélites,UFO,USD,85.76,-10.5,0.7,1.1,,,,,,-11.2,0,,,0.0,,,ok
-2026-11-20,SESG.PA,SES,Telecom y satélites,UFO,EUR,4.168,-8.6,2.6,7.6,6.2,-11.0,-11.7,0.62,1.02,-54.9,0,,,0.0,,,ok
-2026-11-20,TEF.MC,Telefónica,Telecom y satélites,EXV2.DE,EUR,3.363,-3.4,0.6,-1.5,-1.5,4.2,1.2,0.94,1.36,-14.8,0,,,0.0,,,ok
-2026-11-20,TSAT,Telesat,Telecom y satélites,UFO,USD,37.08,-17.5,-6.3,0.8,8.1,12.0,66.9,1.44,3.41,-39.6,0,,,0.0,,,ok
-2026-11-20,VOD.L,Vodafone,Telecom y satélites,EXV2.DE,GBp,108.35,-7.6,-3.6,-7.7,0.2,18.4,40.6,0.8,1.55,-17.7,0,,,0.0,,,ok
-2026-11-20,VSAT,Viasat,Telecom y satélites,UFO,USD,56.26,-16.3,-5.1,4.5,-2.6,18.5,74.2,0.89,1.81,-37.4,0,,,0.0,,,ok
+2026-11-27,ETN,Eaton,Energía y red,GRID,USD,325.92,-1.4,-2.2,-7.6,-5.0,1.9,21.8,1.21,1.93,-28.9,145329,Compras de directivos; Mínimo de 52 semanas,Mixta,5.0,no,2 directivos compraron 145.329 $ en mercado (See Remarks below.); nuevo mínimo de 52 semanas,ok
+2026-11-27,ASTS,AST SpaceMobile,Telecom y satélites,UFO,USD,26.85,5.1,3.8,-30.1,-43.8,-37.5,-21.1,1.21,1.87,-79.8,1025401,Compras de directivos; Mínimo de 52 semanas,Mixta,3.5,no,"Cisneros Adriana (consejero) compró 1.025.401 $ en mercado; nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,COHR,Coherent,Chips e IA,SOXX,USD,223.79,4.1,6.9,16.6,1.1,-9.4,66.6,1.19,1.9,-47.6,49871574,Compras de directivos,Alcista,3.0,no,Pagliuca Stephen G (consejero) compró 49.871.574 $ en mercado,ok
+2026-11-27,PLTR,Palantir,Chips e IA,QQQ,USD,172.17,12.0,11.1,-2.3,1.6,23.0,24.6,1.06,1.73,-17.6,122253519,Compras de directivos,Alcista,3.0,no,Thiel Peter (consejero) compró 122.253.519 $ en mercado,ok
+2026-11-27,NDA.DE,Aurubis,Materias primas críticas,COPX,EUR,115.1,-5.7,-14.5,1.4,-6.0,-19.4,16.7,1.86,5.09,-47.5,0,Volumen anómalo,Bajista,2.0,no,"volumen de la semana 1,9× su media, pico diario 5,1×, con -14,5 pp frente a COPX (2,4 σ)",ok
+2026-11-27,INW.MI,Inwit,Telecom y satélites,EXV2.DE,EUR,7.4,1.9,-0.6,2.5,25.8,26.8,0.2,0.58,0.95,-10.7,0,Ruptura de fuerza relativa,Alcista,2.0,no,"fuerza relativa en máximos de 6 meses: +25,8 pp a 3 meses frente a EXV2.DE (1,6 σ)",ok
+2026-11-27,VOD.L,Vodafone,Telecom y satélites,EXV2.DE,GBp,103.95,-3.9,-6.4,-10.1,-8.0,10.8,29.6,1.53,4.07,-21.1,0,Volumen anómalo,Bajista,2.0,no,"volumen de la semana 1,5× su media, pico diario 4,1×, con -6,4 pp frente a EXV2.DE (1,9 σ)",ok
+2026-11-27,CLS,Celestica,Chips e IA,QQQ,USD,203.24,-15.4,-16.3,-22.2,-24.3,-37.8,-5.3,1.35,2.19,-57.0,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,CRWV,CoreWeave,Chips e IA,QQQ,USD,44.15,-1.7,-2.6,-21.0,-40.9,-51.0,-7.2,1.31,1.95,-68.0,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,BWXT,BWX Technologies,Defensa,ITA,USD,116.57,-0.4,-3.6,-15.3,-15.2,-31.9,-20.0,0.79,1.36,-50.9,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,DRS,Leonardo DRS,Defensa,ITA,USD,33.85,3.3,0.1,-6.1,-2.9,-21.3,9.4,0.72,1.38,-31.6,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,KRMN,Karman,Defensa,ITA,USD,30.91,-6.3,-9.5,-20.5,-24.4,-38.3,-39.5,0.82,1.21,-73.2,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,THEON.AS,Theon International,Defensa,pares de Defensa,EUR,28.6,7.7,-0.9,-2.2,-12.7,-11.7,13.7,1.45,1.97,-25.4,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,CEG,Constellation Energy,Energía y red,XLU,USD,238.1,-5.5,-7.2,-10.7,-18.0,-17.8,-23.7,1.15,1.66,-36.7,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,GRE.MC,Grenergy,Energía y red,EXH9.DE,EUR,51.1,0.4,-2.4,-25.4,-49.3,-66.9,-5.7,1.57,2.11,-62.1,0,Mínimo de 52 semanas; Hundimiento de fuerza relativa,Bajista,1.0,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida; fuerza relativa en mínimos de 6 meses: -49,3 pp a 3 meses frente a EXH9.DE (2,2 σ), 2.ª semana seguida",ok
+2026-11-27,NKT.CO,NKT,Energía y red,GRID,DKK,760.0,-1.9,-7.5,-4.8,-10.8,-10.0,13.6,1.56,2.6,-31.7,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,RED.MC,Redeia,Energía y red,EXH9.DE,EUR,17.05,5.2,2.5,8.9,5.5,13.4,5.6,1.2,1.73,0.0,0,Máximo de 52 semanas,Alcista,1.0,no,nuevo máximo de 52 semanas,ok
+2026-11-27,SLR.MC,Solaria,Energía y red,EXH9.DE,EUR,14.27,3.6,0.8,-9.6,-23.7,-47.6,-8.5,0.87,1.3,-44.6,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,SU.PA,Schneider Electric,Energía y red,GRID,EUR,220.2,-2.8,-8.4,-2.8,-16.5,-4.9,9.2,0.93,1.66,-29.2,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,BKSY,BlackSky,Espacio,UFO,USD,17.4,-7.4,-8.7,-2.2,-14.9,-24.5,15.5,1.13,1.55,-66.3,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,PL,Planet Labs,Espacio,UFO,USD,11.2,-3.7,-5.0,-15.3,-33.4,-39.4,26.5,0.71,1.06,-78.2,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,VOYG,Voyager Technologies,Espacio,UFO,USD,19.42,-11.8,-13.1,-21.9,-32.8,-21.0,34.2,0.85,1.47,-62.5,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,ALB,Albemarle,Materias primas críticas,LIT,USD,82.93,-0.0,-1.7,-2.7,-12.8,-17.4,-19.0,1.02,1.78,-61.3,0,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,ok
+2026-11-27,GOOGL,Alphabet,Chips e IA,QQQ,USD,274.96,0.8,-0.1,-5.2,-12.3,-17.0,4.2,1.23,2.07,-31.6,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,NVDA,NVIDIA,Chips e IA,SOXX,USD,150.49,3.1,5.9,-7.3,-10.5,0.7,25.7,2.81,6.85,-37.1,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,ORCL,Oracle,Chips e IA,QQQ,USD,107.13,-3.1,-4.0,-15.8,-20.9,-43.1,-23.1,0.91,1.72,-56.5,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,AVAV,AeroVironment,Defensa,ITA,USD,95.78,-0.1,-3.3,-25.9,-27.6,-46.3,-53.2,0.85,1.46,-75.6,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,KTOS,Kratos,Defensa,ITA,USD,30.39,2.5,-0.7,-28.2,-34.3,-45.1,-43.2,0.92,1.54,-76.8,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,ANE.MC,Acciona Energía,Energía y red,EXH9.DE,EUR,19.79,5.9,3.1,-9.5,-15.3,-20.0,1.2,0.99,1.5,-18.8,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,SMR,NuScale Power,Energía y red,NLR,USD,3.48,-8.7,-8.4,-22.9,-32.7,-35.0,-68.7,0.71,1.02,-84.8,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,CCJ,Cameco,Materias primas críticas,URA,USD,63.97,4.2,2.4,-3.6,-0.1,-0.7,-0.5,1.14,1.79,-52.3,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,SQM,SQM,Materias primas críticas,LIT,USD,48.7,1.8,0.0,-5.6,-10.1,-6.3,1.8,0.95,1.39,-47.6,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,UEC,Uranium Energy,Materias primas críticas,URA,USD,5.98,3.8,2.1,-8.2,-16.8,-14.9,-28.7,1.1,1.58,-70.3,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,USAR,USA Rare Earth,Materias primas críticas,REMX,USD,6.705,-2.4,-4.9,-19.9,-22.7,-23.0,-10.4,1.13,1.92,-78.2,0,Mínimo de 52 semanas,Bajista,0.5,sí,"nuevo mínimo de 52 semanas, 2.ª semana seguida",ok
+2026-11-27,000660.KS,SK Hynix,Chips e IA,SOXX,KRW,1110000.0,0.8,-7.9,-4.5,-9.9,-9.1,184.9,1.0,1.15,-61.2,0,,,0.0,,,ok
+2026-11-27,005930.KS,Samsung Electronics,Chips e IA,SOXX,KRW,179100.0,-3.0,-11.7,-1.5,-7.0,-2.1,166.8,0.97,1.27,-49.7,0,,,0.0,,,ok
+2026-11-27,6857.T,Advantest,Chips e IA,SOXX,JPY,26585.0,-1.6,1.3,-1.1,-2.6,22.3,73.7,1.45,1.71,-36.5,0,,,0.0,,,ok
+2026-11-27,8035.T,Tokyo Electron,Chips e IA,SOXX,JPY,8220.0,-7.9,-5.1,8.0,-4.8,4.7,43.9,1.37,1.44,-47.5,0,,,0.0,,,ok
+2026-11-27,AIXA.DE,Aixtron,Chips e IA,SOXX,EUR,26.89,-8.6,-17.2,-0.8,-8.4,-23.8,90.9,1.37,2.81,-55.5,0,,,0.0,,,ok
+2026-11-27,ALAB,Astera Labs,Chips e IA,SOXX,USD,206.84,-2.3,0.6,-7.6,-8.2,-11.1,112.5,1.41,2.06,-57.2,0,,,0.0,,,ok
+2026-11-27,AMAT,Applied Materials,Chips e IA,SOXX,USD,322.04,-5.0,-2.2,0.5,-9.8,1.0,78.2,1.4,2.1,-55.3,0,,,0.0,,,ok
+2026-11-27,AMD,AMD,Chips e IA,SOXX,USD,424.54,-13.2,-10.4,-3.7,12.8,12.2,190.5,1.7,3.05,-34.6,0,,,0.0,,,ok
+2026-11-27,AMZN,Amazon,Chips e IA,QQQ,USD,254.12,-1.3,-2.2,10.2,4.7,5.9,14.7,1.19,2.05,-10.5,0,,,0.0,,,ok
+2026-11-27,ANET,Arista Networks,Chips e IA,QQQ,USD,174.73,-7.8,-8.8,3.9,-1.6,22.5,54.6,1.29,2.28,-19.4,0,,,0.0,,,ok
+2026-11-27,APH,Amphenol,Chips e IA,QQQ,USD,75.14,-0.6,-1.5,3.1,4.7,13.8,22.5,1.29,2.03,-15.2,0,,,0.0,,,ok
+2026-11-27,ARM,Arm Holdings,Chips e IA,SOXX,USD,171.55,-3.2,-0.4,-4.4,-7.8,-23.6,85.8,1.24,1.98,-61.0,0,,,0.0,,,ok
+2026-11-27,ASM.AS,ASM International,Chips e IA,SOXX,EUR,618.6,-3.3,-11.9,-1.2,-6.5,-1.0,65.6,1.27,2.09,-42.7,0,,,0.0,,,ok
+2026-11-27,ASML.AS,ASML,Chips e IA,SOXX,EUR,1198.0,2.6,-6.1,0.0,-1.6,9.5,61.2,1.15,1.53,-30.2,0,,,0.0,,,ok
+2026-11-27,AVGO,Broadcom,Chips e IA,SOXX,USD,312.34,-9.9,-7.1,11.9,6.1,-0.6,-4.7,1.46,2.49,-34.9,0,,,0.0,,,ok
+2026-11-27,BESI.AS,BE Semiconductor,Chips e IA,SOXX,EUR,140.4,-1.6,-10.2,6.4,-11.0,-21.2,25.1,0.95,1.39,-56.2,0,,,0.0,,,ok
+2026-11-27,CIEN,Ciena,Chips e IA,QQQ,USD,256.58,-2.3,-3.2,-19.3,-24.6,-46.9,91.6,1.02,1.39,-59.1,0,,,0.0,,,ok
+2026-11-27,CRDO,Credo Technology,Chips e IA,SOXX,USD,115.57,-1.9,1.0,-10.7,-31.3,-23.1,16.6,1.07,1.67,-61.8,0,,,0.0,,,ok
+2026-11-27,DELL,Dell Technologies,Chips e IA,QQQ,USD,316.96,1.4,0.5,-25.9,-22.7,-13.6,310.2,2.24,3.89,-46.1,0,,,0.0,,,ok
+2026-11-27,IFX.DE,Infineon,Chips e IA,SOXX,EUR,43.49,-4.3,-12.9,0.9,-6.9,-19.6,49.8,1.29,1.92,-50.6,0,,,0.0,,,ok
+2026-11-27,INTC,Intel,Chips e IA,SOXX,USD,57.4,3.0,5.8,-17.2,-15.9,-22.0,176.0,1.16,2.03,-59.3,0,,,0.0,,,ok
+2026-11-27,KLAC,KLA,Chips e IA,SOXX,USD,140.86,-0.4,2.4,12.0,1.3,2.9,43.9,1.35,2.18,-53.2,0,,,0.0,,,ok
+2026-11-27,LITE,Lumentum,Chips e IA,SOXX,USD,514.63,-3.8,-1.0,-21.1,-23.0,-11.2,224.8,0.92,1.27,-54.6,0,,,0.0,,,ok
+2026-11-27,LRCX,Lam Research,Chips e IA,SOXX,USD,192.69,-5.4,-2.6,-1.2,-16.2,-10.7,73.7,1.5,2.3,-55.5,0,,,0.0,,,ok
+2026-11-27,MELE.BR,Melexis,Chips e IA,SOXX,EUR,55.7,6.1,-2.5,17.3,3.1,-3.3,13.3,1.21,2.71,-33.7,0,,,0.0,,,ok
+2026-11-27,META,Meta Platforms,Chips e IA,QQQ,USD,628.96,5.5,4.6,13.2,19.1,11.9,-0.0,0.81,1.41,-19.1,0,,,0.0,,,ok
+2026-11-27,MPWR,Monolithic Power Systems,Chips e IA,SOXX,USD,1265.02,-2.4,0.4,27.8,23.1,10.9,38.9,1.33,2.21,-24.9,0,,,0.0,,,ok
+2026-11-27,MRVL,Marvell,Chips e IA,SOXX,USD,140.54,1.5,4.3,-21.5,-15.1,-2.3,212.7,1.25,1.91,-55.6,0,,,0.0,,,ok
+2026-11-27,MSFT,Microsoft,Chips e IA,QQQ,USD,492.85,-1.1,-2.0,3.3,5.5,22.9,16.0,1.16,2.16,-11.2,0,,,0.0,,,ok
+2026-11-27,MU,Micron,Chips e IA,SOXX,USD,646.95,-6.3,-3.5,-11.4,-10.4,-4.4,353.8,1.6,2.15,-46.7,0,,,0.0,,,ok
+2026-11-27,NBIS,Nebius,Chips e IA,QQQ,USD,89.46,-7.7,-8.6,-41.2,-51.2,-52.7,112.3,1.65,2.52,-68.8,0,,,0.0,,,ok
+2026-11-27,NOD.OL,Nordic Semiconductor,Chips e IA,SOXX,NOK,177.0,5.8,-2.9,13.6,26.9,18.7,63.4,1.52,2.42,-14.7,0,,,0.0,,,ok
+2026-11-27,ONTO,Onto Innovation,Chips e IA,SOXX,USD,178.42,-8.9,-6.1,2.7,-14.1,-1.8,69.0,0.95,1.61,-52.9,0,,,0.0,,,ok
+2026-11-27,QCOM,Qualcomm,Chips e IA,SOXX,USD,179.27,10.7,13.5,21.2,32.6,1.4,18.4,1.21,2.01,-27.9,0,,,0.0,,,ok
+2026-11-27,SMCI,Super Micro Computer,Chips e IA,QQQ,USD,23.76,-0.3,-1.3,-23.7,-28.6,-39.1,14.1,1.05,1.65,-52.6,0,,,0.0,,,ok
+2026-11-27,SMHN.DE,SUSS MicroTec,Chips e IA,SOXX,EUR,43.3,-1.3,-9.9,-0.9,-21.8,-24.9,61.1,1.01,1.57,-61.2,0,,,0.0,,,ok
+2026-11-27,SNPS,Synopsys,Chips e IA,SOXX,USD,420.07,-2.5,0.3,10.3,16.8,18.7,24.2,0.73,1.26,-21.4,0,,,0.0,,,ok
+2026-11-27,SOI.PA,Soitec,Chips e IA,SOXX,EUR,95.52,-0.8,-9.4,-7.8,1.2,-9.7,429.2,1.41,2.16,-50.3,0,,,0.0,,,ok
+2026-11-27,STMPA.PA,STMicroelectronics,Chips e IA,SOXX,EUR,37.15,1.2,-7.5,4.5,2.8,-14.8,121.5,1.08,1.39,-46.4,0,,,0.0,,,ok
+2026-11-27,TER,Teradyne,Chips e IA,SOXX,USD,222.96,-1.9,0.9,-5.9,-17.3,-11.8,93.6,1.27,1.94,-53.9,0,,,0.0,,,ok
+2026-11-27,TSM,TSMC,Chips e IA,SOXX,USD,353.34,0.4,3.2,3.4,6.1,15.0,61.5,1.83,3.44,-27.3,0,,,0.0,,,ok
+2026-11-27,XFAB.PA,X-FAB,Chips e IA,SOXX,EUR,4.664,5.5,-3.1,4.3,-5.6,-27.8,10.1,1.07,1.53,-61.8,0,,,0.0,,,ok
+2026-11-27,AIR.PA,Airbus,Defensa,pares de Defensa,EUR,195.72,3.0,-5.9,4.6,0.7,8.1,5.0,0.79,1.19,-9.5,0,,,0.0,,,ok
+2026-11-27,AM.PA,Dassault Aviation,Defensa,pares de Defensa,EUR,306.4,3.8,-5.1,4.4,10.7,0.7,16.0,0.88,1.4,-11.8,0,,,0.0,,,ok
+2026-11-27,BA.L,BAE Systems,Defensa,pares de Defensa,GBp,1929.0,6.5,-2.2,-2.3,-1.2,1.1,31.3,0.81,1.54,-17.2,0,,,0.0,,,ok
+2026-11-27,BAB.L,Babcock International,Defensa,pares de Defensa,GBp,1091.0,8.0,-0.6,11.6,10.7,5.8,-5.2,0.79,1.16,-27.4,0,,,0.0,,,ok
+2026-11-27,CHG.L,Chemring,Defensa,pares de Defensa,GBp,568.0,9.5,1.0,4.7,10.9,14.5,23.7,0.87,2.28,-11.0,0,,,0.0,,,ok
+2026-11-27,CW,Curtiss-Wright,Defensa,ITA,USD,453.45,1.3,-1.9,-6.7,-15.6,-30.9,-10.9,0.61,1.02,-42.7,0,,,0.0,,,ok
+2026-11-27,ESLT,Elbit Systems,Defensa,ITA,USD,685.4,0.5,-2.7,-13.9,6.5,-12.5,73.9,0.76,1.01,-32.2,0,,,0.0,,,ok
+2026-11-27,EXA.PA,Exail Technologies,Defensa,pares de Defensa,EUR,126.3,0.4,-8.7,5.4,2.8,-8.8,61.8,0.65,2.06,-15.1,0,,,0.0,,,ok
+2026-11-27,FCT.MI,Fincantieri,Defensa,pares de Defensa,EUR,12.1,12.3,4.0,-0.5,-0.0,9.8,-25.0,0.94,2.07,-40.2,0,,,0.0,,,ok
+2026-11-27,GD,General Dynamics,Defensa,ITA,USD,363.36,4.6,1.4,0.9,5.8,16.9,9.5,0.75,1.01,-7.8,0,,,0.0,,,ok
+2026-11-27,HAG.DE,Hensoldt,Defensa,pares de Defensa,EUR,83.22,10.8,2.4,-0.4,1.7,2.8,29.0,1.1,1.57,-13.4,0,,,0.0,,,ok
+2026-11-27,HEI,HEICO,Defensa,ITA,USD,342.89,3.5,0.3,8.8,11.8,9.2,2.3,0.89,1.25,-8.5,0,,,0.0,,,ok
+2026-11-27,HII,Huntington Ingalls,Defensa,ITA,USD,304.48,6.8,3.6,8.1,14.0,10.5,-6.6,0.55,0.86,-32.0,0,,,0.0,,,ok
+2026-11-27,HO.PA,Thales,Defensa,pares de Defensa,EUR,239.2,7.1,-1.6,5.2,1.2,1.1,9.1,0.88,1.07,-12.0,0,,,0.0,,,ok
+2026-11-27,IDR.MC,Indra,Defensa,pares de Defensa,EUR,57.38,15.5,7.4,-8.1,-5.1,3.4,44.4,1.43,2.55,-12.3,0,,,0.0,,,ok
+2026-11-27,KOG.OL,Kongsberg Gruppen,Defensa,pares de Defensa,NOK,356.3,9.2,0.6,2.1,17.1,15.8,76.8,0.84,1.45,-14.7,0,,,0.0,,,ok
+2026-11-27,LDO.MI,Leonardo,Defensa,pares de Defensa,EUR,52.18,9.1,0.6,5.6,3.3,0.0,11.8,0.94,1.31,-17.8,0,,,0.0,,,ok
+2026-11-27,LDOS,Leidos,Defensa,ITA,USD,131.78,5.6,2.5,-7.3,3.4,14.9,-23.7,0.79,1.45,-32.9,0,,,0.0,,,ok
+2026-11-27,LHX,L3Harris,Defensa,ITA,USD,266.09,3.7,0.6,0.5,11.6,-4.9,-1.2,0.65,1.22,-28.8,0,,,0.0,,,ok
+2026-11-27,LMT,Lockheed Martin,Defensa,ITA,USD,605.88,5.9,2.8,-5.5,18.4,27.5,47.8,0.87,1.31,-9.3,0,,,0.0,,,ok
+2026-11-27,MRCY,Mercury Systems,Defensa,ITA,USD,75.36,-2.5,-5.6,-5.8,-6.0,-23.7,17.8,0.66,1.23,-40.3,0,,,0.0,,,ok
+2026-11-27,NOC,Northrop Grumman,Defensa,ITA,USD,561.47,3.5,0.4,-0.0,13.4,11.3,2.1,0.65,0.87,-26.2,0,,,0.0,,,ok
+2026-11-27,QQ.L,QinetiQ,Defensa,pares de Defensa,GBp,484.4,5.4,-3.4,-5.8,1.6,2.1,35.7,1.54,2.86,-15.2,0,,,0.0,,,ok
+2026-11-27,R3NK.DE,Renk,Defensa,pares de Defensa,EUR,35.03,14.7,6.5,-2.2,-21.9,-36.3,-24.7,0.85,1.33,-46.5,0,,,0.0,,,ok
+2026-11-27,RHM.DE,Rheinmetall,Defensa,pares de Defensa,EUR,791.1,14.1,5.9,-21.3,-27.6,-39.2,-28.5,1.03,1.84,-58.4,0,,,0.0,,,ok
+2026-11-27,RTX,RTX,Defensa,ITA,USD,198.48,3.0,-0.2,0.1,3.5,22.8,19.0,0.87,1.37,-11.6,0,,,0.0,,,ok
+2026-11-27,SAAB-B.ST,Saab,Defensa,pares de Defensa,SEK,643.1,8.6,0.0,-1.7,5.9,17.8,47.3,0.92,1.29,-11.5,0,,,0.0,,,ok
+2026-11-27,ABBN.SW,ABB,Energía y red,GRID,CHF,65.74,1.8,-3.9,-1.0,-6.3,-5.1,34.2,1.01,1.41,-25.8,0,,,0.0,,,ok
+2026-11-27,BE,Bloom Energy,Energía y red,GRID,USD,163.02,-3.0,-3.8,-19.5,-9.1,-24.3,150.4,1.12,1.98,-52.9,0,,,0.0,,,ok
+2026-11-27,ELE.MC,Endesa,Energía y red,EXH9.DE,EUR,43.74,1.4,-1.3,-1.7,-3.7,16.3,46.4,0.89,1.18,-4.9,0,,,0.0,,,ok
+2026-11-27,ELI.BR,Elia,Energía y red,EXH9.DE,EUR,132.2,4.7,1.9,-0.1,-3.2,-8.5,26.8,1.18,1.59,-5.6,0,,,0.0,,,ok
+2026-11-27,ENEL.MI,Enel,Energía y red,EXH9.DE,EUR,9.658,2.6,-0.2,1.4,-3.3,-4.2,9.9,0.83,1.17,-3.8,0,,,0.0,,,ok
+2026-11-27,ENR.DE,Siemens Energy,Energía y red,GRID,EUR,119.18,0.7,-4.9,-4.3,-8.4,-8.3,18.7,1.03,1.76,-36.5,0,,,0.0,,,ok
+2026-11-27,EOAN.DE,E.ON,Energía y red,EXH9.DE,EUR,18.88,1.5,-1.3,-2.8,-1.3,-3.2,27.3,0.67,0.93,-4.2,0,,,0.0,,,ok
+2026-11-27,GEV,GE Vernova,Energía y red,GRID,USD,735.31,-2.8,-3.6,-7.1,-5.6,-4.3,59.1,1.35,2.07,-37.4,0,,,0.0,,,ok
+2026-11-27,HUBB,Hubbell,Energía y red,GRID,USD,434.01,3.6,2.8,8.7,9.3,12.6,6.6,0.91,1.53,-21.7,0,,,0.0,,,ok
+2026-11-27,IBE.MC,Iberdrola,Energía y red,EXH9.DE,EUR,23.21,2.4,-0.4,2.7,8.9,13.3,26.3,0.74,1.56,-2.1,0,,,0.0,,,ok
+2026-11-27,LR.PA,Legrand,Energía y red,GRID,EUR,124.5,-2.3,-7.9,0.8,-0.3,1.5,6.5,1.01,1.69,-21.0,0,,,0.0,,,ok
+2026-11-27,NEE,NextEra Energy,Energía y red,XLU,USD,84.95,2.1,0.5,2.7,1.6,0.0,1.0,0.75,1.22,-11.3,0,,,0.0,,,ok
+2026-11-27,NEX.PA,Nexans,Energía y red,GRID,EUR,118.4,-1.3,-7.0,0.5,-6.8,-7.8,2.5,1.08,1.82,-28.2,0,,,0.0,,,ok
+2026-11-27,NG.L,National Grid,Energía y red,EXH9.DE,GBp,1257.5,2.6,-0.2,-2.1,2.9,0.7,14.5,0.96,2.04,-10.1,0,,,0.0,,,ok
+2026-11-27,NRG,NRG Energy,Energía y red,XLU,USD,93.83,-0.0,-1.7,-5.8,-19.4,-31.0,-38.1,1.04,1.69,-48.4,0,,,0.0,,,ok
+2026-11-27,NTGY.MC,Naturgy,Energía y red,EXH9.DE,EUR,30.38,1.2,-1.6,1.7,-2.8,2.8,15.0,0.56,0.88,-2.1,0,,,0.0,,,ok
+2026-11-27,OKLO,Oklo,Energía y red,NLR,USD,20.85,0.0,0.3,-7.2,-17.3,-31.1,-67.3,0.94,1.6,-81.3,0,,,0.0,,,ok
+2026-11-27,PRY.MI,Prysmian,Energía y red,GRID,EUR,101.15,0.6,-5.0,-3.7,-6.5,-15.9,34.1,1.22,2.45,-35.5,0,,,0.0,,,ok
+2026-11-27,PWR,Quanta Services,Energía y red,GRID,USD,580.6,-1.2,-2.0,5.0,11.1,1.6,39.7,1.43,2.33,-26.0,0,,,0.0,,,ok
+2026-11-27,RWE.DE,RWE,Energía y red,EXH9.DE,EUR,57.26,2.8,0.0,-4.8,-10.1,-5.1,36.8,0.67,1.28,-5.8,0,,,0.0,,,ok
+2026-11-27,TLN,Talen Energy,Energía y red,XLU,USD,359.64,1.0,-0.6,0.5,19.5,-7.2,-5.0,1.02,1.84,-17.9,0,,,0.0,,,ok
+2026-11-27,TRN.MI,Terna,Energía y red,EXH9.DE,EUR,9.538,2.1,-0.6,-1.0,-7.8,-7.3,7.8,1.02,1.36,-6.8,0,,,0.0,,,ok
+2026-11-27,VRT,Vertiv,Energía y red,GRID,USD,178.71,-3.3,-4.1,-17.3,-17.4,-24.9,48.4,1.17,2.08,-52.5,0,,,0.0,,,ok
+2026-11-27,VST,Vistra,Energía y red,XLU,USD,122.65,-1.2,-2.9,-17.2,-14.3,-24.5,-13.0,0.75,1.64,-31.6,0,,,0.0,,,ok
+2026-11-27,AVIO.MI,Avio,Espacio,UFO,EUR,39.13,0.3,-6.9,25.1,39.6,34.2,32.6,0.87,1.78,-10.8,0,,,0.0,,,ok
+2026-11-27,FLY,Firefly Aerospace,Espacio,UFO,USD,19.44,-0.4,-1.7,4.8,4.2,-18.2,18.5,0.93,1.65,-66.9,0,,,0.0,,,ok
+2026-11-27,GOMX.ST,GomSpace,Espacio,UFO,SEK,14.0,7.2,-0.0,9.7,29.2,1.4,-10.5,0.86,1.79,-44.4,0,,,0.0,,,ok
+2026-11-27,LUNR,Intuitive Machines,Espacio,UFO,USD,10.0,2.2,0.9,-7.0,-23.8,-38.4,27.8,1.15,1.62,-78.1,0,,,0.0,,,ok
+2026-11-27,MDA.TO,MDA Space,Espacio,UFO,CAD,42.0,14.6,7.4,9.1,15.3,7.6,80.8,0.66,1.44,-37.4,0,,,0.0,,,ok
+2026-11-27,OHB.DE,OHB,Espacio,UFO,EUR,196.8,14.4,7.2,-13.1,11.7,-16.5,114.3,0.78,1.11,-67.9,0,,,0.0,,,ok
+2026-11-27,RDW,Redwire,Espacio,UFO,USD,6.43,-1.2,-2.5,-22.1,-30.1,-34.8,72.4,0.98,1.55,-75.2,50996,,,0.0,,,ok
+2026-11-27,RKLB,Rocket Lab,Espacio,UFO,USD,50.88,-0.2,-1.5,-6.5,-9.0,-25.0,42.4,0.85,1.15,-66.1,0,,,0.0,,,ok
+2026-11-27,SATL,Satellogic,Espacio,UFO,USD,2.65,-3.3,-4.6,-24.0,-34.9,-33.0,157.8,1.28,3.24,-75.3,0,,,0.0,,,ok
+2026-11-27,SPIR,Spire Global,Espacio,UFO,USD,7.8,-1.8,-3.1,-12.5,-30.0,-26.4,24.2,1.35,2.76,-69.4,0,,,0.0,,,ok
+2026-11-27,ANTO.L,Antofagasta,Materias primas críticas,COPX,GBp,2707.0,2.1,-6.8,0.5,-0.3,-7.1,24.3,1.28,1.93,-39.2,0,,,0.0,,,ok
+2026-11-27,ATYM.L,Atalaya Mining,Materias primas críticas,COPX,GBp,725.5,2.5,-6.4,1.7,-1.4,15.0,27.4,1.01,1.64,-34.6,0,,,0.0,,,ok
+2026-11-27,BOL.ST,Boliden,Materias primas críticas,COPX,SEK,479.2,7.2,-1.7,10.7,13.6,7.7,21.1,1.33,1.67,-32.2,0,,,0.0,,,ok
+2026-11-27,FCX,Freeport-McMoRan,Materias primas críticas,COPX,USD,50.77,3.4,-0.1,-3.7,1.7,8.3,69.4,1.62,2.75,-36.3,0,,,0.0,,,ok
+2026-11-27,GLEN.L,Glencore,Materias primas críticas,COPX,GBp,465.85,3.8,-5.1,5.1,7.2,6.8,56.6,1.32,2.3,-25.9,0,,,0.0,,,ok
+2026-11-27,ILU.AX,Iluka Resources,Materias primas críticas,REMX,AUD,5.72,9.7,1.7,5.1,17.5,20.7,0.7,0.92,1.75,-32.8,0,,,0.0,,,ok
+2026-11-27,KAP.L,Kazatomprom,Materias primas críticas,URA,USD,56.1,1.4,-7.4,6.0,9.8,,,1.29,2.89,-26.7,0,,,0.0,,,ok
+2026-11-27,LYC.AX,Lynas Rare Earths,Materias primas críticas,REMX,AUD,13.6,9.0,1.0,12.2,22.9,19.4,-0.7,0.99,1.44,-38.4,0,,,0.0,,,ok
+2026-11-27,MP,MP Materials,Materias primas críticas,REMX,USD,35.81,-2.3,-4.8,3.7,5.5,10.4,-27.0,1.15,1.68,-50.7,0,,,0.0,,,ok
+2026-11-27,NXE,NexGen Energy,Materias primas críticas,URA,USD,7.34,5.9,4.2,2.3,7.0,6.4,11.4,1.39,2.27,-47.3,0,,,0.0,,,ok
+2026-11-27,UMI.BR,Umicore,Materias primas críticas,LIT,EUR,16.47,4.0,-2.3,-3.5,-6.7,-2.9,23.5,1.26,1.79,-37.8,0,,,0.0,,,ok
+2026-11-27,AMP.MC,Amper,Telecom y satélites,EXV2.DE,EUR,4.585,8.4,5.9,-0.9,3.5,-1.0,33.7,1.22,2.22,-15.9,0,,,0.0,,,ok
+2026-11-27,CLNX.MC,Cellnex,Telecom y satélites,EXV2.DE,EUR,25.6,2.8,0.4,0.5,2.8,5.9,5.9,0.77,1.06,-20.0,0,,,0.0,,,ok
+2026-11-27,ERIC-B.ST,Ericsson,Telecom y satélites,EXV2.DE,SEK,106.9,5.0,2.5,-2.6,14.7,-2.5,23.2,0.51,0.8,-14.7,0,,,0.0,,,ok
+2026-11-27,ETL.PA,Eutelsat,Telecom y satélites,UFO,EUR,1.589,7.8,0.5,-14.7,-3.9,-20.9,-3.5,0.67,1.12,-64.8,0,,,0.0,,,ok
+2026-11-27,GSAT,Globalstar,Telecom y satélites,UFO,USD,86.61,0.6,-0.8,10.0,19.6,46.6,42.9,1.29,2.26,-0.2,0,,,0.0,,,ok
+2026-11-27,IRDM,Iridium,Telecom y satélites,UFO,USD,44.12,1.0,-0.3,2.9,8.0,28.4,195.1,0.94,1.78,-20.6,0,,,0.0,,,ok
+2026-11-27,NOKIA.HE,Nokia,Telecom y satélites,EXV2.DE,EUR,6.928,7.5,5.1,-16.3,-16.1,-37.7,63.0,0.7,1.35,-52.4,0,,,0.0,,,ok
+2026-11-27,SATS,EchoStar,Telecom y satélites,UFO,USD,90.51,1.4,0.1,4.0,,,,0.67,1.71,-6.0,0,,,0.0,,,ok
+2026-11-27,SESG.PA,SES,Telecom y satélites,UFO,EUR,4.502,8.0,0.8,10.4,8.8,-12.5,-11.0,0.59,1.12,-51.3,0,,,0.0,,,ok
+2026-11-27,TEF.MC,Telefónica,Telecom y satélites,EXV2.DE,EUR,3.444,2.4,-0.0,4.4,-2.4,4.6,-0.7,0.93,1.35,-12.7,0,,,0.0,,,ok
+2026-11-27,TSAT,Telesat,Telecom y satélites,UFO,USD,43.72,5.8,4.5,2.8,15.5,23.0,83.6,1.67,3.36,-28.8,0,,,0.0,,,ok
+2026-11-27,VSAT,Viasat,Telecom y satélites,UFO,USD,64.6,5.1,3.8,-10.8,8.9,22.5,145.4,0.89,1.85,-28.1,0,,,0.0,,,ok
