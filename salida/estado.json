@@ -1,6 +1,6 @@
 {
- "fecha_datos": "2026-11-27",
- "generado_utc": "2026-11-28 15:58",
+ "fecha_datos": "2026-12-04",
+ "generado_utc": "2026-12-05 16:04",
  "valores": 160,
  "con_datos": 160,
  "senales": 12,
@@ -8,6 +8,6 @@
  "datos_atrasados": [],
  "referencias_sin_datos": [],
  "divisas_sin_cambio": [],
- "sec": "ok (OpenInsider; 5 valores con compras)",
- "segundos": 94
+ "sec": "ok (OpenInsider; 2 valores con compras)",
+ "segundos": 83
 }
