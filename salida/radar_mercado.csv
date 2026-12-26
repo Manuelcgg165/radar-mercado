@@ -1,13 +1,13 @@
 fecha_datos,ticker,nombre,tema,referencia,senales,direccion,puntuacion,repetida,detalle,precio,divisa,ret_5d,rel_5d,rel_1m,rel_3m,vol_semana_x,dist_max52,compras_directivos_usd
-2026-12-18,USAR,USA Rare Earth,Materias primas críticas,REMX,Compras de directivos; Volumen anómalo; Mínimo de 52 semanas,Mixta,6.0,no,"Blitzer Michael (consejero) compró 2.796.000 $ en mercado; volumen de la semana 2,2× su media, pico diario 3,5×, con -24,1 pp frente a REMX (2,2 σ); nuevo mínimo de 52 semanas",5.09,USD,-20.0,-24.1,-24.6,-37.6,2.19,-83.4,2796000
-2026-12-18,GEV,GE Vernova,Energía y red,GRID,Compras de directivos,Alcista,3.0,no,Angel Stephen F (consejero) compró 1.043.096 $ en mercado,817.66,USD,19.7,15.0,3.3,-1.8,0.99,-30.4,1043096
-2026-12-18,AVGO,Broadcom,Chips e IA,SOXX,Ruptura de fuerza relativa,Alcista,2.0,no,"fuerza relativa en máximos de 6 meses: +29,9 pp a 3 meses frente a SOXX (1,5 σ)",391.05,USD,11.8,0.1,5.6,29.9,1.78,-18.5,0
-2026-12-18,SNPS,Synopsys,Chips e IA,SOXX,Ruptura de fuerza relativa,Alcista,2.0,no,"fuerza relativa en máximos de 6 meses: +42,5 pp a 3 meses frente a SOXX (1,6 σ)",480.88,USD,10.9,-0.8,5.9,42.5,1.27,-10.0,0
-2026-12-18,TSAT,Telesat,Telecom y satélites,UFO,Volumen anómalo,Alcista,2.0,no,"volumen de la semana 1,8× su media, pico diario 4,8×, con +18,3 pp frente a UFO (1,9 σ)",56.21,USD,23.3,18.3,19.2,17.4,1.83,-8.5,0
-2026-12-18,ANET,Arista Networks,Chips e IA,QQQ,Máximo de 52 semanas,Alcista,1.0,no,nuevo máximo de 52 semanas,226.2,USD,19.7,13.5,14.2,20.0,1.26,0.0,0
-2026-12-18,GOOGL,Alphabet,Chips e IA,QQQ,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,282.49,USD,5.4,-0.8,-2.8,-12.6,1.08,-29.7,0
-2026-12-18,NVDA,NVIDIA,Chips e IA,SOXX,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,141.22,USD,11.1,-0.6,-11.6,-18.9,1.35,-40.9,0
-2026-12-18,RHM.DE,Rheinmetall,Defensa,pares de Defensa,Hundimiento de fuerza relativa,Bajista,1.0,no,"fuerza relativa en mínimos de 6 meses: -35,5 pp a 3 meses frente a pares de Defensa (2,0 σ)",776.4,EUR,-4.3,-2.2,-9.6,-35.5,1.05,-59.2,0
-2026-12-18,ANE.MC,Acciona Energía,Energía y red,EXH9.DE,Hundimiento de fuerza relativa,Bajista,1.0,no,"fuerza relativa en mínimos de 6 meses: -24,9 pp a 3 meses frente a EXH9.DE (1,6 σ)",19.01,EUR,-4.9,-4.5,-5.1,-24.9,3.02,-22.0,0
-2026-12-18,ETN,Eaton,Energía y red,GRID,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,335.34,USD,5.0,0.3,-3.6,-11.7,1.31,-26.9,0
-2026-12-18,RDW,Redwire,Espacio,UFO,Mínimo de 52 semanas,Bajista,1.0,no,nuevo mínimo de 52 semanas,6.66,USD,-0.2,-5.2,-7.7,-38.1,1.1,-74.3,0
+2026-12-25,TSM,TSMC,Chips e IA,SOXX,Compras de directivos,Alcista,4.0,no,2 directivos compraron 170.550 $ en mercado (VP),348.11,USD,-2.5,2.2,-10.6,3.3,0.6,-28.1,170550.0
+2026-12-25,UEC,Uranium Energy,Materias primas críticas,URA,Compras de directivos,Alcista,3.0,no,Abraham Spencer (consejero) compró 100.122 $ en mercado,5.95,USD,8.0,5.9,-4.5,-12.6,1.19,-70.5,100122.0
+2026-12-25,AMP.MC,Amper,Telecom y satélites,EXV2.DE,Volumen anómalo; Máximo de 52 semanas,Alcista,3.0,no,"volumen de la semana 3,2× su media, pico diario 6,4×, con +17,0 pp frente a EXV2.DE (2,9 σ); nuevo máximo de 52 semanas",5.8,EUR,21.6,17.0,21.1,11.6,3.18,0.0,0.0
+2026-12-25,AVGO,Broadcom,Chips e IA,SOXX,Ruptura de fuerza relativa,Alcista,2.0,no,"fuerza relativa en máximos de 6 meses: +41,3 pp a 3 meses frente a SOXX (2,1 σ)",398.38,USD,2.6,7.3,22.7,41.3,1.25,-16.8,0.0
+2026-12-25,MP,MP Materials,Materias primas críticas,REMX,Volumen anómalo,Alcista,2.0,no,"volumen de la semana 3,8× su media, pico diario 7,8×, con +21,1 pp frente a REMX (3,0 σ)",41.56,USD,25.1,21.1,5.3,13.4,3.83,-42.8,0.0
+2026-12-25,AM.PA,Dassault Aviation,Defensa,pares de Defensa,Máximo de 52 semanas,Alcista,1.0,no,nuevo máximo de 52 semanas,371.4,EUR,6.6,0.6,3.1,8.5,1.19,-0.1,0.0
+2026-12-25,HAG.DE,Hensoldt,Defensa,pares de Defensa,Máximo de 52 semanas,Alcista,1.0,no,nuevo máximo de 52 semanas,96.2,EUR,5.2,-0.5,1.5,8.8,1.19,0.0,0.0
+2026-12-25,IDR.MC,Indra,Defensa,pares de Defensa,Máximo de 52 semanas,Alcista,1.0,no,nuevo máximo de 52 semanas,71.28,EUR,6.8,0.8,8.5,-1.1,0.93,0.0,0.0
+2026-12-25,RHM.DE,Rheinmetall,Defensa,pares de Defensa,Hundimiento de fuerza relativa,Bajista,1.0,no,"fuerza relativa en mínimos de 6 meses: -37,1 pp a 3 meses frente a pares de Defensa (2,1 σ)",824.3,EUR,4.2,-1.5,-11.4,-37.1,0.94,-56.6,0.0
+2026-12-25,SAAB-B.ST,Saab,Defensa,pares de Defensa,Máximo de 52 semanas,Alcista,1.0,no,nuevo máximo de 52 semanas,758.1,SEK,7.9,2.4,0.2,4.2,1.15,0.0,0.0
+2026-12-25,ENEL.MI,Enel,Energía y red,EXH9.DE,Máximo de 52 semanas,Alcista,1.0,no,nuevo máximo de 52 semanas,10.08,EUR,1.6,-0.8,2.7,1.1,1.74,0.0,0.0
+2026-12-25,TLN,Talen Energy,Energía y red,XLU,Máximo de 52 semanas,Alcista,1.0,no,nuevo máximo de 52 semanas,439.32,USD,12.7,9.7,25.4,35.0,1.1,0.0,0.0
